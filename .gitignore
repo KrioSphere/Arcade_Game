@@ -1,0 +1,18 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Настройки PyCharm
+.idea/
+
+# База данных (исключаем, чтобы у преподавателя создалась своя пустая)
+highscores.db
+*.db
+
+make_textures.py
+make_sounds.py
